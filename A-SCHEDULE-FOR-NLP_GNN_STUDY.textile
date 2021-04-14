@@ -13,8 +13,7 @@ Presenter: Keejun Han
 Presenter: 
 
   
-(5.12) (BERT) BERT: Pre-training of Deep Bidirectional Transformers for
-Language Understanding
+(5.12) (BERT) BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
 Presenter: 
 
 (5.26) TBD 
