@@ -3,6 +3,8 @@ For sample datasets, please refer to the below:
 2. KORQUAD: https://korquad.github.io/
 
 
+***
+
 (4.14) Introduction to Information Retrieval, Presenter: Keejun Han
 
 (4.28) (Word2Vec) Efficient Estimation of Word Representations in Vector Space, (Doc2Vec) Distributed Representations of Sentences and Documents, Presenter: 
